@@ -123,3 +123,45 @@ div img {
 #contactDetails ul li a:hover { 
 	color: #E7717D;
 }
+
+.pub-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pub-table td {
+  padding: 14px;
+  vertical-align: top;
+}
+
+.pub-table td:first-child {
+  width: 160px;
+  text-align: center;
+  padding-left: 0;
+}
+
+.pub-table img {
+  max-width: 150px;
+  max-height: 110px;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.cv-list {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.cv-list > li {
+  margin-bottom: 10px;
+}
+
+.cv-list ul {
+  list-style-type: circle;
+  margin-left: 22px;
+  margin-top: 4px;
+}
